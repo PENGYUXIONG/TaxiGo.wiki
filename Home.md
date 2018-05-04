@@ -1,8 +1,8 @@
 # TaxiGo develop Team
 ##### Chuyang Liu, Bowei Wang, Pengyu Xiong, Miran Zhou
 
-* [User Story](u)
-* [User Case](U)
-* [Test Cases](t)
-* [UML](U)
-* [Terminology](t)
+* [User Story](User Story)
+* [User Case](User Case)
+* [Test Cases](Test Cases)
+* [UML](UML)
+* [Terminology](Terminology)
