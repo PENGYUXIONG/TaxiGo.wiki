@@ -33,6 +33,7 @@ US 09.02.01 As a driver or passenger, I want to view any attached photograph for
 US 10.01.01 As a passenger, I want to specify a geo location on a map as further viewable details to a task of mine.<br>
 US 10.02.01 As a passenger or driver, I want to view any geo location for a task, on a map.<br>
 US 10.03.01 As a driver, I want to see a map of all tasks (that have locations), with status: requested, that are within 5 km of my current location.<br>
+US 10,04.01 As a driver or passenger, I Want to see the route of the trip on the map with both driver and passenger's locations can be seen.<br>
 ##### Rating
 US 11.01.01 As a passenger or driver, I want to view the specific driver.<br>
 US 11.01.02 As a passenger, I want to give rating to the driver that completed my task.<br>
