@@ -2,4 +2,4 @@
 * [User Story](UserStory)
 * [Test Case](TestCase)
 * [Terminology](Terminology)
-* [Release Planning](Release Planning)
+* [Release Planning](ReleasePlanning)
