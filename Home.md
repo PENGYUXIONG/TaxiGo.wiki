@@ -6,3 +6,4 @@
 * [Test Cases](TestCases)
 * [UML](UML)
 * [Terminology](Terminology)
+* [Release Planning](Release Planning)
