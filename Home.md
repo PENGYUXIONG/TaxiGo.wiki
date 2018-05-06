@@ -7,3 +7,4 @@
 * [UML](UML)
 * [Terminology](Terminology)
 * [Release Planning](ReleasePlanning)
+* [Model](Model)
