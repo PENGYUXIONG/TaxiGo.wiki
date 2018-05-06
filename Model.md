@@ -1,0 +1,55 @@
+# Model
+
+##### Requested_Task
+Passenger_ID (int)<br>
+Navigation (Navigation)<br>
+Task_status ( String)<br>
+Price (float)<br>
+
+##### Assigned Task
+Driver_id (int)<br>
+
+
+##### Completed Task
+Driver_id (int)<br>
+
+
+##### Navigation
+Driver_location (Geopoint)<br>
+Start_Location (Geopoint)<br>
+Target_location (Geopoint)<br>
+Received_order_time (time)<br>
+Time_estimation (time)<br>
+Pick_up_time (time)<br>
+Arrive_time (time)<br>
+Route()<br>
+Distance (float)<br>
+Estimated_price (float)<br>
+
+
+##### User
+(encryption) <br>
+User_Id (int) <br>
+Password (String) <br>
+Name (string) <br>
+Primary_address (String) <br>
+Telephone (int) <br>
+Email (String) <br>
+User_type (String) <br>
+(<br>
+Plate_number (String)<br>
+Truck_type (String)<br>
+Truck_brand (String)<br>
+Truck_color (String)<br>
+Rating (Float)<br>
+//Payment_inf (Payment)<br>
+)<br>
+
+
+##### //Payment
+(encryption) <br>
+Card_holder_name(String)<br>
+Card_num (int)<br>
+Expire_date (date)<br>
+CVV_num (int)<br>
+Billing_address (String)<br>
