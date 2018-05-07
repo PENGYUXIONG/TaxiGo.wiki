@@ -6,7 +6,6 @@ Navigation (Navigation)<br>
 Task_status ( String)<br>
 Price (float)<br>
 Picture (Bitmap) <br>
-Task_loc (geopoint) <br>
 description (String) <br>
 
 ##### //Bidded Task
