@@ -5,6 +5,7 @@ Passenger_ID (int)<br>
 Navigation (Navigation)<br>
 Task_status ( String)<br>
 Price (float)<br>
+Picture (Bitmap) <br>
 
 ##### Assigned Task
 Driver_id (int)<br>
@@ -34,16 +35,19 @@ Name (string) <br>
 Primary_address (String) <br>
 Telephone (int) <br>
 Email (String) <br>
+Portrait (Bitmap) <br>
 User_type (String) <br>
 (<br>
-Plate_number (String)<br>
-Truck_type (String)<br>
-Truck_brand (String)<br>
-Truck_color (String)<br>
+truck (Truck) <br>
 Rating (Float)<br>
 //Payment_inf (Payment)<br>
 )<br>
 
+##### Truck
+Plate_number (String)<br>
+Truck_color (String)<br>
+Truck_type (String)<br>
+Truck_brand (String)<br>
 
 ##### //Payment
 (encryption) <br>
