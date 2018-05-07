@@ -22,7 +22,6 @@ Received_order_time (time)<br>
 Time_estimation (time)<br>
 Pick_up_time (time)<br>
 Arrive_time (time)<br>
-Route()<br>
 Distance (float)<br>
 Estimated_price (float)<br>
 
