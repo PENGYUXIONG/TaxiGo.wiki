@@ -9,6 +9,9 @@ Picture (Bitmap) <br>
 Task_loc (geopoint) <br>
 description (String) <br>
 
+##### //Bidded Task
+Bidded_list (ArrayList)
+
 ##### Assigned Task
 Driver_id (int)<br>
 
@@ -39,9 +42,9 @@ Telephone (int) <br>
 Email (String) <br>
 Portrait (Bitmap) <br>
 User_type (String) <br>
-(<br>
-truck (Truck) <br>
 Rating (Float)<br>
+(<br>
+truck (Truck) <br>\
 //Payment_inf (Payment)<br>
 )<br>
 
