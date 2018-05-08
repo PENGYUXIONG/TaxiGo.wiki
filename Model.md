@@ -1,12 +1,14 @@
 # Model
 
-##### Requested_Task
+##### Task (abstract)
 Passenger_ID (int)<br>
 Navigation (Navigation)<br>
 Task_status ( String)<br>
 Price (float)<br>
 Picture (Bitmap) <br>
 description (String) <br>
+
+##### Requested Task
 
 ##### //Bidded Task
 Bidded_list (ArrayList)
