@@ -1,5 +1,5 @@
 # TaxiGo develop Team
-##### Chuyang Liu, Tianyi li, Bowei Wang, Pengyu Xiong, Miran Zhou, Yi Zhao
+##### Chuyang Liu, Tianyi li, Pengyu Xiong, Yi Zhao
 
 * [User Story](UserStory)
 * [User Case](UserCase)
