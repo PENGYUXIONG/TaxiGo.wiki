@@ -35,7 +35,7 @@ Estimated_price (float)<br>
 
 ##### User
 (encryption) <br>
-User_Id (int) <br>
+User_Id (String) <br>
 Password (String) <br>
 Name (string) <br>
 Primary_address (String) <br>
